@@ -1,6 +1,6 @@
 Welcome to the lyceum wiki!
 
-* [US1 Registro candidatos](US1---Registro-candidatos)
+* [US1 Registro candidatos](US1)
 * [US2](US2)
 * [US3](US3)
 * [US4](US4)
