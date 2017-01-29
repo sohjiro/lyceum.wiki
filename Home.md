@@ -9,7 +9,7 @@ Welcome to the lyceum wiki!
 - [ ] [US7 Listar alumnos](US7)  
 - [ ] [US8 Alumnos por sede](US8)  
 - [X] [US9 Alumnos por evento](US9)  
-- [ ] [US10 Registro por colores](US10)  
+- [X] [US10 Registro por colores](US10)  
 - [ ] [US11 Correos por evento](US11)  
 - [ ] [US12 Envío de correo por selección](US12)  
 - [ ] [US13 Visualizar todos los eventos](US13)  
