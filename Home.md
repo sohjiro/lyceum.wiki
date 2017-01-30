@@ -6,7 +6,7 @@ Welcome to the lyceum wiki!
 - [X] [US4 Alta Eventos](US4)  
 - [ ] [US5 Importar](US5)  
 - [ ] [US6 Registro pago](US6)  
-- [ ] [US7 Listar alumnos](US7)  
+- [ ] [US7 Listar alumnos](US7) -- Pendiente --  
 - [ ] [US8 Alumnos por sede](US8)  
 - [X] [US9 Alumnos por evento](US9)  
 - [X] [US10 Registro por colores](US10)  
