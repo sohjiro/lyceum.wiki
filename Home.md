@@ -6,6 +6,9 @@ Welcome to the lyceum wiki!
 - [X] [US9 Alumnos por evento](US9)  
 - [X] [US10 Registro por colores](US10)  
 - [X] [US13 Visualizar todos los eventos](US13)  
+- [ ] [US14 Administrar tipos de evento](US14)  
+- [ ] [US15 Administrar sedes](US15)  
+- [ ] [US16 Administrar nombres de eventos](US16)  
 - [ ] [US8 Alumnos por sede](US8)  
 - [ ] [US11 Correos por evento](US11)  
 - [ ] [US12 Envío de correo por selección](US12)  
@@ -13,3 +16,4 @@ Welcome to the lyceum wiki!
 - [ ] [US2 Asignar promoción](US2)  
 - [ ] [US5 Importar](US5)  
 - [ ] [US7 Listar alumnos](US7) -- Pendiente --  
+
