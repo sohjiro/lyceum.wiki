@@ -1,7 +1,6 @@
 Welcome to the lyceum wiki!
 
 - [X] [US1 Registro candidatos](US1)  
-
 - [X] [US3 Asignar estado a los candidatos](US3)  
 - [X] [US4 Alta Eventos](US4)  
 - [X] [US9 Alumnos por evento](US9)  
