@@ -10,7 +10,7 @@ Welcome to the lyceum wiki!
 - [ ] [US15 Administrar sedes](US15)  
 - [ ] [US16 Administrar nombres de eventos](US16)  
 - [X] [US8 Alumnos por sede](US8)  
-- [ ] [US17 Visualizar progreso de un estudiante](US17)  
+- [ ] [US17 Visualizar progreso de un candidato](US17)  
 - [ ] [US11 Correos por evento](US11)  
 - [ ] [US12 Envío de correo por selección](US12)  
 - [ ] [US6 Registro pago](US6)  
